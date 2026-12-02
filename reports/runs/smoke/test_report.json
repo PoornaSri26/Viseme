@@ -1,0 +1,102 @@
+{
+  "caveat": "synthetic sanity data unless data.root points at a real corpus",
+  "corpus_cer": 0.9672131147540983,
+  "corpus_wer": 1.0,
+  "mean_utterance_wer": 1.0,
+  "n_test": 5,
+  "rank_wer": 1.0,
+  "risk_coverage": [
+    {
+      "coverage": 1.0,
+      "n": 5,
+      "wer": 1.0
+    },
+    {
+      "coverage": 0.8,
+      "n": 4,
+      "wer": 1.0
+    },
+    {
+      "coverage": 0.4,
+      "n": 2,
+      "wer": 1.0
+    },
+    {
+      "coverage": 0.2,
+      "n": 1,
+      "wer": 1.0
+    },
+    {
+      "coverage": 0.2,
+      "n": 1,
+      "wer": 1.0
+    }
+  ],
+  "run_id": "smoke",
+  "slices_by_length": [
+    {
+      "bucket": "medium(5-6)",
+      "corpus_cer": 0.9672131147540983,
+      "corpus_wer": 1.0,
+      "n": 5
+    }
+  ],
+  "slices_by_speaker": [
+    {
+      "corpus_cer": 0.9672131147540983,
+      "corpus_wer": 1.0,
+      "n": 5,
+      "speaker": "spk02"
+    }
+  ],
+  "split_mode": "speaker",
+  "std_utterance_wer": 0.0,
+  "top_missed_words": [
+    [
+      "green",
+      3
+    ],
+    [
+      "place",
+      3
+    ],
+    [
+      "soon",
+      3
+    ],
+    [
+      "in",
+      2
+    ],
+    [
+      "zero",
+      2
+    ],
+    [
+      "now",
+      2
+    ],
+    [
+      "four",
+      2
+    ],
+    [
+      "f",
+      2
+    ],
+    [
+      "d",
+      1
+    ],
+    [
+      "one",
+      1
+    ]
+  ],
+  "utterance_wer_ci95": {
+    "hi": 1.0,
+    "lo": 1.0,
+    "mean": 1.0
+  },
+  "wer_at_50pct_coverage": 1.0
+}

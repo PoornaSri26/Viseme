@@ -1,0 +1,28 @@
+{
+  "comparable_to_literature": true,
+  "hash": {
+    "test": "0d2b389fe2977213130ad74d89a28fb293533499",
+    "train": "d37863523f10dc9eadc6f1c0bfda86c0f23190a1",
+    "val": "f9f431b5bafe4039eb101ec52df72398002f4985"
+  },
+  "mode": "speaker",
+  "n": {
+    "test": 5,
+    "train": 10,
+    "val": 5
+  },
+  "note": "speaker-disjoint: this is the only split that may be reported as a result",
+  "seed": 0,
+  "speakers": {
+    "test": [
+      "spk02"
+    ],
+    "train": [
+      "spk01",
+      "spk03"
+    ],
+    "val": [
+      "spk00"
+    ]
+  }
+}

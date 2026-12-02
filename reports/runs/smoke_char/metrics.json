@@ -1,0 +1,39 @@
+{
+  "best_epoch": 1,
+  "best_val_wer": 1.0,
+  "caveat": "synthetic sanity data unless data.root points at a real corpus",
+  "config": "configs/smoke.yaml",
+  "device": "cpu",
+  "git_commit": "c6688c4",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.6481951713562015,
+      "val_wer": 1.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.7786661148071286,
+      "val_wer": 1.0
+    }
+  ],
+  "n_params": 51183,
+  "n_test": 5,
+  "n_train": 10,
+  "n_val": 5,
+  "run_id": "smoke_char",
+  "seed": 0,
+  "split_hashes": {
+    "test": "0d2b389fe2977213130ad74d89a28fb293533499",
+    "train": "d37863523f10dc9eadc6f1c0bfda86c0f23190a1",
+    "val": "f9f431b5bafe4039eb101ec52df72398002f4985"
+  },
+  "split_mode": "speaker",
+  "target": "char",
+  "test_corpus_cer": 0.9672131147540983,
+  "test_corpus_wer": 1.0,
+  "test_mean_wer": 1.0,
+  "test_rank_wer": 1.0,
+  "test_std_wer": 0.0,
+  "wall_seconds": 5.1
+}

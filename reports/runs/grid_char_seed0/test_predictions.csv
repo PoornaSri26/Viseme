@@ -1,0 +1,25 @@
+utt_id,speaker,ref,hyp,wer,confidence,n_frames
+spk02_0000,spk02,bin red in d one again,h,1.0,0.049413062611856955,66
+spk02_0001,spk02,set blue at f three now,in l,1.0,0.05084240644745481,60
+spk02_0002,spk02,place red with e one now,inpl,1.0,0.05015689180596648,63
+spk02_0003,spk02,bin green by c four please,,1.0,0.0,69
+spk02_0004,spk02,bin white by a three soon,in l,1.0,0.05095650757562001,60
+spk02_0005,spk02,place red with f two now,inpl,1.0,0.05017846751333296,63
+spk02_0006,spk02,bin white at c five again,h,1.0,0.04943107903256712,66
+spk02_0007,spk02,place green by d two please,,1.0,0.0,69
+spk02_0008,spk02,place green in d five soon,,1.0,0.0,69
+spk02_0009,spk02,bin blue by f two now,n pl,1.0,0.050620883020715476,57
+spk02_0010,spk02,lay green with d five soon,h,1.0,0.04945230889322076,66
+spk02_0011,spk02,bin white with f five again,,1.0,0.0,69
+spk04_0000,spk04,place red in c five again,,1.0,0.0,69
+spk04_0001,spk04,place blue at c one now,inpl,1.0,0.05005408239289144,63
+spk04_0002,spk04,place red with e one please,,1.0,0.0,69
+spk04_0003,spk04,bin white by a two now,n pl,1.0,0.05066032982092678,54
+spk04_0004,spk04,bin red with c two soon,h,1.0,0.049979546176638724,63
+spk04_0005,spk04,bin blue with d two please,,1.0,0.0,66
+spk04_0006,spk04,bin white at f three soon,h,1.0,0.04939521763174327,63
+spk04_0007,spk04,bin red in f five now,inpl,1.0,0.050069001960130935,60
+spk04_0008,spk04,lay white at a zero now,inpl,1.0,0.050062630249925175,57
+spk04_0009,spk04,lay blue with a zero soon,,1.0,0.0,63
+spk04_0010,spk04,place white with e five now,,1.0,0.0,63
+spk04_0011,spk04,set blue in b two now,inpl,1.0,0.050067105191354,57

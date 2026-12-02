@@ -1,0 +1,34 @@
+# Stage A: character-level CTC on a speaker-disjoint split.
+# This is the pipeline-sanity config; it is the one to debug augmentation and decoding on.
+target: char
+decode: greedy
+
+data:
+  root: data/synthetic
+  frames_per_phoneme: 3
+  image_size: 64
+  max_frames: 320
+  seed: 0
+  speakers: 6
+  utts_per_speaker: 12
+
+split:
+  mode: speaker          # speaker | overlapped (overlapped = legacy, not a result)
+  test_speakers: 2
+  val_speakers: 1
+  seed: 0
+
+augment:
+  time_mask: 8
+  brightness: 0.10
+
+train:
+  epochs: 12
+  batch_size: 4
+  lr: 0.003
+  weight_decay: 0.01
+  grad_clip: 5.0
+  width: 24
+  hidden: 128
+  dropout: 0.1
+  num_workers: 0

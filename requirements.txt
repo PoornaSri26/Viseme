@@ -1,0 +1,9 @@
+# CPU is enough for the sanity harness; a GPU is needed for LRS3-scale training.
+torch>=2.2
+numpy>=1.26
+PyYAML>=6.0
+# optional, for the real pipelines:
+# opencv-python>=4.9      # face detect / landmarks / 25 fps resampling
+# mediapipe>=0.10         # landmark crops
+# jiwer>=3.0              # cross-check WER against a reference implementation
+# wandb>=0.17             # run tracking (log git hash + split hash with every run)

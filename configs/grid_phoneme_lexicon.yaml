@@ -1,0 +1,41 @@
+# Stage B-lite: phoneme-first CTC + lexicon decode.
+#
+# Same front-end as the char config; the target and the decoder change. This is the local
+# stand-in for VALLR (arXiv 2503.21408): predict phonemes with CTC, then map phonemes to
+# text with a language model. Here the "language model" is the pronunciation lexicon, so it
+# has no contextual prior -- expect it to lose to char CTC on homophenes ("c" vs "d") and to
+# gain wherever the visual signal is phonetically clean. Swapping in a LoRA-tuned LLM on
+# text-only phoneme/sentence pairs is the cheapest accuracy win in that paper (25.6 -> 18.7
+# WER on LRS3), and it is the next thing to do after this baseline.
+target: phoneme
+decode: lexicon
+
+data:
+  root: data/synthetic
+  frames_per_phoneme: 3
+  image_size: 64
+  max_frames: 320
+  seed: 0
+  speakers: 6
+  utts_per_speaker: 12
+
+split:
+  mode: speaker
+  test_speakers: 2
+  val_speakers: 1
+  seed: 0
+
+augment:
+  time_mask: 8
+  brightness: 0.10
+
+train:
+  epochs: 12
+  batch_size: 4
+  lr: 0.003
+  weight_decay: 0.01
+  grad_clip: 5.0
+  width: 24
+  hidden: 128
+  dropout: 0.1
+  num_workers: 0

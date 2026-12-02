@@ -1,0 +1,6 @@
+utt_id,speaker,ref,hyp,hyp_phonemes,confidence,n_frames,n_words,words_error,edits,bucket
+spk02_0000,spk02,place green in d zero soon,u,,0.05042323203737618,72,6,1.0,6,medium(5-6)
+spk02_0001,spk02,place green in b one now,u,,0.050436638165617484,66,6,1.0,6,medium(5-6)
+spk02_0002,spk02,bin red with a zero now,u,,0.05040860358613696,63,6,1.0,6,medium(5-6)
+spk02_0003,spk02,lay blue at f four soon,uau,,0.05069483300176794,60,6,1.0,6,medium(5-6)
+spk02_0004,spk02,place green by f four soon,u,,0.05043169611976695,69,6,1.0,6,medium(5-6)

@@ -1,0 +1,6 @@
+utt_id,speaker,ref,hyp,wer,confidence,n_frames
+spk02_0000,spk02,place green in d zero soon,u,1.0,0.05042323203737618,72
+spk02_0001,spk02,place green in b one now,u,1.0,0.050436638165617484,66
+spk02_0002,spk02,bin red with a zero now,u,1.0,0.05040860358613696,63
+spk02_0003,spk02,lay blue at f four soon,uau,1.0,0.05069483300176794,60
+spk02_0004,spk02,place green by f four soon,u,1.0,0.05043169611976695,69

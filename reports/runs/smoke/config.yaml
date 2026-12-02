@@ -1,0 +1,33 @@
+# 1-minute smoke config: proves the code paths, produces numbers that mean nothing.
+target: char
+decode: greedy
+
+data:
+  root: data/smoke
+  frames_per_phoneme: 3
+  image_size: 64
+  max_frames: 128
+  seed: 0
+  speakers: 4
+  utts_per_speaker: 5
+
+split:
+  mode: speaker
+  test_speakers: 1
+  val_speakers: 1
+  seed: 0
+
+augment:
+  time_mask: 4
+  brightness: 0.10
+
+train:
+  epochs: 2
+  batch_size: 2
+  lr: 0.003
+  weight_decay: 0.01
+  grad_clip: 5.0
+  width: 8
+  hidden: 48
+  dropout: 0.1
+  num_workers: 0
